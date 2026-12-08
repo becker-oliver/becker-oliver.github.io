@@ -1,4 +1,4 @@
-# Academic Website – Oliver Becker
+# Academic Website
 
 Personal academic website featuring my research, publications and academic CV.
 
